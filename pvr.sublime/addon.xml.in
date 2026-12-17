@@ -21,6 +21,8 @@
       <icon>icon.png</icon>
     </assets>
     <news>
+v22.1.6
+- Live stream read by the add-on is reported as realtime: Kodi uses its live-TV buffering, not the recording one
 v22.1.5
 - Builds for Windows x86_64, Android aarch64/armv7 and macOS (x86_64 + arm64)
 v22.1.4

@@ -87,6 +87,7 @@ public:
   void CloseLiveStream() override;
   int ReadLiveStream(unsigned char *pBuffer, unsigned int iBufferSize) override;
   bool CanPauseStream() override;
+  bool IsRealTimeStream() override;
 
 protected:
   void Process();

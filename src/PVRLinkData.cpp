@@ -516,6 +516,12 @@ bool PVRLinkData::CanPauseStream()
   return m_streamHandle.IsOpen();
 }
 
+// The add-on reads live TV itself: report it as a realtime stream.
+bool PVRLinkData::IsRealTimeStream()
+{
+  return m_streamHandle.IsOpen();
+}
+
 class ATTR_DLL_LOCAL CSublimeAddon : public kodi::addon::CAddonBase
 {
 public:
